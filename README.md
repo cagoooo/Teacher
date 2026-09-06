@@ -1,5 +1,7 @@
 # Teacher
 
+🌐 **線上使用：[學校教師管理系統 - 含請假、代課、代理課務管理功能（React + Firebase）](https://cagoooo.github.io/Teacher/)**
+
 學校教師管理系統 - 含請假、代課、代理課務管理功能（React + Firebase）
 
 ---
@@ -15,7 +17,7 @@
 - Repository：`cagoooo/Teacher`
 - 可見性：公開
 - 主要技術：JavaScript、React、Vite、Firebase
-- 線上入口：未在 GitHub repository metadata 設定
+- 線上入口：<https://cagoooo.github.io/Teacher/>
 
 ### 可以怎麼應用
 
